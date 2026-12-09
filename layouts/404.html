@@ -3,10 +3,11 @@
 <section class="headline center">
 	<div>
 		{{- with partial "img/overlay.html" (dict "type" "error") "error" }}
-			{{- if and (reflect.IsImageResource .) (reflect.IsImageResourceProcessable .) }}
+			{{- if and (reflect.IsImageResource .) (reflect.IsImageResourceWithMeta .) }}
 				<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="404 Image" />
 			{{- else }}
-				<img src="{{ .RelPermalink }}" width="{{ site.Params.huggingsite.layoutImages.error.size }}" height="{{ site.Params.huggingsite.layoutImages.error.size }}" alt="404 image" />
+				{{- $size := partialCached "img/layout-size.html" "error" "error" }}
+				<img src="{{ .RelPermalink }}"{{ with $size.width }} width="{{ . }}"{{ end }}{{ with $size.height }} height="{{ . }}"{{ end }} alt="404 image" />
 			{{- end }}
 		{{- end }}
 	</div>
@@ -25,7 +26,6 @@
 		{{ .ContentWithoutSummary }}
 	</section>
 {{- end }}
-{{ range hugo.Deps }}{{- warnf "%s" (debug.Dump .) }}{{- end }}
 {{- end }}
 
 {{- define "footer-left" }}

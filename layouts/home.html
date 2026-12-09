@@ -5,7 +5,8 @@
 			{{- if and (reflect.IsImageResource .) (reflect.IsImageResourceWithMeta .) }}
 				<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Site Teaser Image" />
 			{{- else }}
-				<img src="{{ .RelPermalink }}" width="{{ site.Params.huggingsite.layoutImages.site.size }}" height="{{ site.Params.huggingsite.layoutImages.site.size }}" alt="Site Teaser Image" />
+				{{- $size := partialCached "img/layout-size.html" "home" "home" }}
+				<img src="{{ .RelPermalink }}"{{ with $size.width }} width="{{ . }}"{{ end }}{{ with $size.height }} height="{{ . }}"{{ end }} alt="Site Teaser Image" />
 			{{- end }}
 		{{- else }}
 			{{- errorf " generation of headline image failed: %s" templates.Current.Name }}
