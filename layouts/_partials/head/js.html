@@ -18,4 +18,17 @@
 {{- else }}
 	{{- warnf "Theme switcher not found [ %s ]" $themeTogglePath }}
 {{- end }}
+
+{{- if site.SearchClient }}
+	{{- $searchPath := "js/search.js" }}
+	{{- with resources.Get $searchPath }}
+		{{- with . | js.Build }}
+      <script type="module" src="{{ .RelPermalink }}" defer></script>
+		{{- else }}
+			{{- warnf "js.Build failed for %s" $searchPath }}
+		{{- end }}
+	{{- else }}
+		{{- warnf "Search script not found [ %s ]" $searchPath }}
+	{{- end }}
+{{- end }}
 {{- /**/ -}}

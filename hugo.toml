@@ -30,7 +30,8 @@ title = "HuggingSite"
       method      = 6
       quality     = 100
       useSharpYuv = true
-
+[search]
+   enable = true
 [module]
    [module.hugoVersion]
       min = "0.172.0"

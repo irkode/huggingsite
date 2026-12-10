@@ -21,4 +21,5 @@
    --github-mark: var(--light-github-mark);
 
    --icon-license: url("img/license-mit-blue.svg");
+   --search-icon: url("img/search.svg");
 }
