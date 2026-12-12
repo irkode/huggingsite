@@ -59,11 +59,7 @@
       border-bottom: 1px solid color-mix(in srgb, var(--menu-button-bg) 25%, transparent);
    }
    a {
-      color: var(--accent);
       font-weight: 600;
-   }
-   a:hover {
-      color: var(--accent-hover);
    }
    p {
       margin: 0;

@@ -22,6 +22,18 @@ pre {
    margin-bottom: calc(0.25em + 0.25rem); /* same as p */
    padding: 0.5em 0.75em;
 }
+/* links: accent color, explicit underline, dimmed when visited */
+a {
+   color: var(--link);
+   text-decoration: underline;
+}
+a:visited {
+   color: var(--link-visited);
+}
+a:hover,
+a:focus-visible {
+   color: var(--accent-hover);
+}
 /* inline code */
 code:not(pre code) {
    background-color: var(--code-inline-bg);
