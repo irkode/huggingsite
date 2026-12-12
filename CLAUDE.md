@@ -6,8 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - Huggingsite: a bare personal Hugo **theme** (Hugo module `github.com/irkode/huggingsite`), not a site
 - No `content/` here; there is no demo site in this repo (demo: https://irkode.github.io/huggingsite/)
-- Requires Hugo >= 0.172.0 (see `[module.hugoVersion]` in `hugo.toml`); uses css.Build, js.Build and image filters; works with the standard edition
-- Hugo version is pinned by hvm in `.hvm` (`v0.172.0/standard`); bump `.hvm` and `[module.hugoVersion] min` in `hugo.toml` together
+- Requires Hugo >= 0.172.1 (see `[module.hugoVersion]` in `hugo.toml`); uses css.Build, js.Build and image filters; works with the standard edition
+- Hugo version is pinned by hvm in `.hvm` (`v0.172.1/standard`); bump `.hvm` and `[module.hugoVersion] min` in `hugo.toml` together
 
 ## Commands
 
@@ -34,6 +34,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
    - `head/opengraph.html` and `img/og-image.html`: OpenGraph tags and image
 - Assets (`assets/`): CSS files are prefixed with numbers (`000-reset`, `005-*`, `020-layout`, ...) and the order is set by the `@import` list in `huggingsite.css`. A new file must be added there
 - Theme state has 3 modes: auto (follows OS), forced opposite, forced same-as-OS. Logic is in `theme-toggle.js`
+- Search: `site.SearchClient` + `assets/js/search.js`; API of Hugo's generated search client is documented in `docs/search/`
 
 ## Site contract
 
