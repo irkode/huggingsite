@@ -6,6 +6,7 @@
 
 @import "./chroma.css";
 
+@import "015-base.css";
 @import "020-layout.css";
 @import "025-theme-toggle.css";
 @import "026-search.css";
