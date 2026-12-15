@@ -18,7 +18,7 @@
 			<div class="header-left">
 				<a href="{{ absURL "" }}">
 					{{- with partialCached "img/overlay.html" (dict "type" "logo") "logo" }}
-						<img src="{{ .RelPermalink }}" id="site-logo" class="header-icon" alt="Home" />
+						<img src="{{ .RelPermalink }}" id="site-logo" class="header-icon" width="48px" height="48px" alt="Home" />
 					{{- end }}
 				</a>
 			</div>
@@ -34,14 +34,14 @@
 			<div class="header-right">
 				{{- if site.SearchClient }}
 					<button type="button" id="search-toggle" class="icon-button" aria-haspopup="dialog" aria-controls="search-dialog">
-						<img id="search-toggle-icon" class="header-icon" alt="Search" />
+						<img id="search-toggle-icon" class="header-icon" width="48px" height="48px" alt="Open Search" />
 					</button>
 				{{- end }}
 				{{- with site.Params.huggingsite.urls.repo }}
-					<a href="{{ . }}"><img id="github-mark" class="header-icon" alt="View on GitHub" /></a>
+					<a href="{{ . }}"><img id="github-mark" class="header-icon" width="48px" height="48px" alt="View on GitHub" /></a>
 				{{- end }}
 				<button type="button" id="theme-toggle" class="icon-button">
-					<img id="theme-toggle-icon" class="header-icon" alt="Toggle Theme" />
+					<img id="theme-toggle-icon" class="header-icon" class="header-icon" width="48px" height="48px" alt="Toggle Theme" />
 				</button>
 			</div>
 		</header>
