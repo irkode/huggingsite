@@ -34,4 +34,4 @@ title = "HuggingSite"
    enable = true
 [module]
    [module.hugoVersion]
-      min = "0.172.1"
+      min = "0.172.3"

@@ -6,8 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - Huggingsite: a bare personal Hugo **theme** (Hugo module `github.com/irkode/huggingsite`), not a site
 - No `content/` here; there is no demo site in this repo (demo: https://irkode.github.io/huggingsite/)
-- Requires Hugo >= 0.172.1 (see `[module.hugoVersion]` in `hugo.toml`); uses css.Build, js.Build and image filters; works with the standard edition
-- Hugo version is pinned by hvm in `.hvm` (`v0.172.1/standard`); bump `.hvm` and `[module.hugoVersion] min` in `hugo.toml` together
+- Requires Hugo >= 0.172.3 (see `[module.hugoVersion]` in `hugo.toml`); uses css.Build, js.Build and image filters; works with the standard edition
+- Hugo version is pinned by hvm in `.hvm` (`v0.172.3/standard`); bump `.hvm` and `[module.hugoVersion] min` in `hugo.toml` together
 
 ## Commands
 
