@@ -16,6 +16,7 @@
          image   = "img/site.png"
          overlay = "img/site-overlay.png"
          scale   = "220x220"
+         overlayPlacement = "bottomleft"
 
       [huggingsite.layoutImages.error]
          overlay = "img/error-overlay.png"
